@@ -65,23 +65,25 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Keshavs252004&show_icons=true&theme=tokyonight" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavs252004&layout=compact&theme=tokyonight" height="170"/>
 </p>
+
 
 ---
 
 ## 🏆 GitHub Trophies
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&margin-w=10&margin-h=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Keshavs252004&theme=tokyonight&margin-w=10&margin-h=10"/>
 </p>
+
 
 ---
-
 ## 👁‍🗨 Profile Views
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00c6ff&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Keshavs252004&label=Profile%20Views&color=00c6ff&style=for-the-badge" />
 </p>
+
 
 ---
 
